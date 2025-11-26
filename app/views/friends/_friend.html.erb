@@ -1,0 +1,25 @@
+<p id=""><%=  %></p>
+<div class="jumbotron p-5 mb-4 bg-light rounded-3 max-width: 600px">
+  <div class="container-fluid py-2">
+
+    <h1 class="display-4">
+      <%= friend.first_name %>
+      <%= friend.last_name %>
+    </h1>
+
+    <p class="lead mt-3">
+      <strong>Email:</strong> <%= friend.email %><br>
+      <strong>Phone:</strong> <%= friend.phone %><br>
+      <strong>Twitter:</strong> <%= friend.twitter %>
+    </p>
+
+    <hr class="my-4">
+
+   <div class="d-flex">
+    <%= link_to "Edit", edit_friend_path(friend), class: "btn btn-secondary me-2" %>
+    <%= button_to "Delete", friend, method: :delete, onclick: "return confirm('Are you sure?');", class: "btn btn-danger me-2" %>
+    <%= link_to "Back", friends_path, class: "btn btn-dark" %>
+  </div>
+    
+  </div>
+</div>
